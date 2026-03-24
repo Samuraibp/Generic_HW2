@@ -7,6 +7,8 @@ namespace Generic_HW
         static void Main(string[] args)
         {
             int n = MyMin<int>(2, 4, 20);
+            int num = MyMax<int>(2, 4, 20);
+            Console.WriteLine(num);
             Console.WriteLine(n);
         }
 
